@@ -18,4 +18,4 @@ In cryptography, the one-time pad (OTP) is an encryption technique that cannot b
 Tough Level
 * Caesar ■■
 * Vigenè ■■■■■■■
-* OTpad  ■■■■■■■■■■■■■■■
+* OTpad   ■■■■■■■■■■■■■■■
